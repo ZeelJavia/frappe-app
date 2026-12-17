@@ -5,6 +5,7 @@ app_description = "Practice frappe application"
 app_email = "zeeljavia123@gmail.com"
 app_license = "mit"
 
+print("Hello World")
 # Apps
 # ------------------
 
