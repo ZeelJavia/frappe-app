@@ -28,4 +28,8 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Run Semgrep scan
-        run: semgrep scan --config auto
+        run: |
+          echo "Checking Semgrep installation..."
+          semgrep --version
+          echo "Starting security scan..."
+          semgrep scan --config auto --verbose
